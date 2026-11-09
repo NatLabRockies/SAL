@@ -15,6 +15,9 @@ from gpytorch.priors.torch_priors import LogNormalPrior
 SQRT2 = sqrt(2)
 SQRT3 = sqrt(3)
 
+# Copied from BoTorch (botorch/models/utils/gpytorch_modules.py):
+# https://github.com/pytorch/botorch/blob/main/botorch/models/utils/gpytorch_modules.py
+# Copyright (c) Meta Platforms, Inc. and affiliates. Licensed under the MIT License.
 def get_covar_module_with_dim_scaled_prior(
     ard_num_dims: int,
     batch_shape: torch.Size | None = None,
