@@ -161,3 +161,19 @@ Every experiment goes through `SAL._run_experiment(T, G, t_prev)`, which returns
 - **Different ground truth:** override `_rectification_model`.
 - **Different noise model:** override `rectification_factor`.
 - **Real hardware:** override `_run_experiment`.
+
+## How to cite
+
+If you use this code, please cite:
+
+> *Citation will be added upon publication.*
+
+```bibtex
+@article{sal_placeholder,
+  title   = {TBD},
+  author  = {TBD},
+  journal = {TBD},
+  year    = {TBD},
+  doi     = {TBD}
+}
+```
