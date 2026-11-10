@@ -1,4 +1,4 @@
-# Safe Active Learning (SAL) for time-dependent device degradation
+# Safe Active Learning (SAL) for time-dependent semiconductor gas sensor device degradation
 
 Simulation code for a safe active learning campaign that maps how the rectification
 factor **R** of a device degrades over time **t** (min), temperature **T** (°C) and
