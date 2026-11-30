@@ -168,12 +168,4 @@ If you use this code, please cite:
 
 > *Citation will be added upon publication.*
 
-```bibtex
-@article{sal_placeholder,
-  title   = {TBD},
-  author  = {TBD},
-  journal = {TBD},
-  year    = {TBD},
-  doi     = {TBD}
-}
 ```
